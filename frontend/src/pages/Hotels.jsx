@@ -18,7 +18,7 @@ const Hotels = () => {
     <>
       <Navbar />
       <div style={{ padding: 20 }}>
-        <h2>Available Hotels</h2>
+        <h1 className="text-green-500 flex, items-center, justify-center">Available Hotels</h1>
 
         <div style={{ display: "flex", flexWrap: "wrap", gap: 20 }}>
           {hotels.map((hotel) => (
